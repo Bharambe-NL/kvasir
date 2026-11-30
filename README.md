@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/lh_banner_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/lh_banner_light.png">
-    <img src="docs/assets/lh_banner_light.png" alt="Kvasir" width="640">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/kvasir_banner_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/kvasir_banner_light.png">
+    <img src="docs/assets/kvasir_banner_light.png" alt="Kvasir" width="640">
   </picture>
 </p>
 
@@ -19,8 +19,6 @@
 Kvasir teaches hard material step by step, keeps what was taught in a knowledge graph, and brings it back for review until it stays. It is a desktop app (Next.js in Electron). A mobile companion is planned.
 
 Kvasir uses AI agents to plan and teach lessons from your current understanding to your goal. Your answers, confidence and thinking decide what comes next. Teaching builds understanding one reasoning step at a time. Practice makes it usable. Review keeps it. The knowledge graph carries it across sessions.
-
-![Kvasir teaching session](docs/assets/teaching-session.png)
 
 ## How it works
 
@@ -40,17 +38,23 @@ What you are taught is stored as propositions and reasoning chains: individual c
 
 Later teaching sessions read the graph to build on what you know. Practice sessions draw their material from it. The graph stores ideas and their connections. Your learner state (reviews and schedules) lives apart from it, so the graph stays objective.
 
-![Kvasir knowledge graph](docs/assets/knowledge-graph.png)
+![The knowledge graph with the retention overlay on](docs/assets/knowledge-graph.png)
 
 ## Features
 
 **Spaced review.** The Review page shows today's cards, at most 20 new and 200 in total per day. Read the question, think, reveal the answer with Space, and rate your recall from 1 to 4. Questions are written ahead by a model: a cue for new cards, an applied scenario for cards you already know. The graph can show a retention overlay, the sidebar shows how many cards are due, and any session can be left out of review.
 
+![The Review page with a card revealed](docs/assets/review.png)
+
 **Regulation grounding.** Import an EU regulation from EUR-Lex, or a PDF or Markdown document, and every proposition taught from it cites the exact article or paragraph with a verbatim quote. A citation chip opens the source with the quote highlighted. When a newer version of a document changes or removes the cited text, the proposition is marked "Outdated". Tested on DORA, PSD2 and the EBA guidelines.
 
 **Voice sessions and drive mode.** A voice session runs with no need to look at the screen. Start one from the Voice door in the sidebar, then say what you want to learn. The tutor follows a Socratic voice contract: one question at a time, hints before answers, no formulas read aloud and no multiple choice. You can talk over it to cut it off, and it waits for you to finish. The drive screen has one big Pause button (Space and the media key work too). The Mac stays awake while the display sleeps. "Review by voice" on the Review page reads your due cards aloud and takes spoken ratings. Speech uses Deepgram, with a choice of six voices.
 
+![The drive screen before a voice session starts](docs/assets/drive-mode.png)
+
 **Look and feel.** Dark, Light or System mode, four themes (Kvasir, Sepia, Forest and E-ink) and a custom highlight colour.
+
+![The four themes: Kvasir dark, Sepia light, Forest dark and E-ink light](docs/assets/themes.png)
 
 **Your data, your way.**
 - Store data in plain files or in one SQLite database, and move between the two (`docs/sqlite.md`).
